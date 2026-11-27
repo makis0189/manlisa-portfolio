@@ -40,6 +40,7 @@ const classifyLink = (link) => {
   if (href.includes('wa.me')) return 'whatsapp_click';
   if (href.startsWith('mailto:')) return 'email_click';
   if (href.startsWith('tel:')) return 'phone_click';
+  if (link.classList.contains('live-btn')) return 'live_site_click';
   if (link.classList.contains('github-btn')) return 'project_github_click';
   if (href.includes('github.com')) return 'github_profile_click';
   if (href.includes('linkedin.com')) return 'linkedin_click';
